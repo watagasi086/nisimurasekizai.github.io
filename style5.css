@@ -1,0 +1,737 @@
+
+/* ========================================
+   全体共通設定
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ページ全体の基本設定 */
+html {
+    width: auto;
+    height: auto;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #FBFAF5;
+}
+
+
+/* ========================================
+   ヘッダー
+======================================== */
+
+header {
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+}
+
+.logo {
+    width: auto;
+    height: 80px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ナビゲーション */
+nav {
+    position: absolute;
+}
+
+header nav {
+    top: 30px;
+    right: 0;
+}
+
+nav ul {
+    margin-right: 50px;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+/* メイン画像とキャッチコピー */
+header div {
+    position: relative;
+    width: 100%;
+}
+
+header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* リンクの基本設定 */
+a {
+    color: #000000;
+    background-color: #EFEFD7;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   メインコンテンツ
+======================================== */
+
+main {
+    width: auto;
+    height: auto;
+    margin: 20px 30px;
+}
+
+/* コンテンツの表示枠 */
+.waku {
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 10px solid #A7A796;
+    position: relative;
+}
+
+/* 各施工実例の表示枠 */
+.wakuwaku {
+    width: auto;
+    height: auto;
+    margin: 20px 50px;
+    background-color: #fff;
+    border: 10px solid #A7A796;
+    text-align: right;
+    position: relative;
+}
+
+/* 施工実例の画像サイズ */
+.wakuwaku img {
+    width: auto;
+    height: 500px;
+}
+
+/* 詳細リンク */
+.waku a {
+    font-size: 30px;
+    background-color: #a9a9a1;
+}
+
+/* 見出しの装飾 */
+.waku h1 {
+    border-bottom: 10px solid #F1E4B5;
+}
+
+/* 見出し表示部分 */
+.wakumozi {
+    width: 355px;
+    height: 80px;
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    background-color: #c9c9c9;
+    border-bottom: 20px solid #F1E4B5;
+}
+
+/* 見出しの基本設定 */
+main h1 {
+    width: fit-content;
+    margin: 15px auto 0px;
+}
+
+/* コンテンツの配置 */
+article {
+    width: 712px;
+    height: auto;
+    margin-right: auto;
+}
+
+section {
+    flex-flow: row wrap;
+}
+
+/* メインコンテンツ内の画像 */
+.osyare {
+    position: relative;
+    width: 715px;
+}
+
+main img {
+    width: 500px;
+    height: fit-content;
+    object-fit: cover;
+}
+
+/* 合格証書の画像（最大1000px・画面が狭いときは縮小・中央寄せ） */
+#goukaku {
+    display: block;
+    width: 1000px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* 詳細リンク画像 */
+.kuwasiku {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    border: 0px;
+}
+
+main a {
+    background-color: #00000000;
+}
+
+/* 画像横に表示する説明欄 */
+.content {
+    position: absolute;
+    top: 70px;
+    left: 314px;
+    width: 381px;
+    height: 300px;
+    z-index: -1;
+    background-color: #EFEFD7;
+    border: 10px solid #A7A796;
+}
+
+/* 説明欄の見出し */
+main h2 {
+    font-size: 30px;
+    margin: 10px;
+}
+
+/* 会社基本情報の枠（社名・代表者・TEL・メール） */
+.company-info {
+    padding: 20px 30px;
+}
+
+/* 項目名のあとの空白を詰めずに表示（「TEL    ：」の位置をそろえる） */
+.company-info h2 {
+    white-space: pre-wrap;
+}
+
+/* 地図の枠：地図と住所を横並びにする（狭い画面では住所が下に折り返す） */
+.map-area {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Googleマップ：固定の1000px幅をやめ、空いた幅に合わせて伸縮（最大1000px） */
+.map-area iframe {
+    flex: 1 1 500px;
+    min-width: 0;
+    max-width: 1000px;
+    height: 600px;
+}
+
+/* 住所表示部分：地図の右横に配置（以前は left:1200px の固定位置で画面外にはみ出していた） */
+.zyuusyo {
+    flex: 0 1 320px;
+    padding: 15px;
+    background-color: #c9c9c9;
+}
+
+.zyuusyo h2 {
+    font-size: 22px;
+    margin: 8px 0;
+    white-space: pre-wrap;
+}
+
+/* 説明欄の文章 */
+main p {
+    margin-top: 10px;
+    margin-left: 75px;
+    font-size: 18px;
+    word-break: keep-all;
+}
+
+
+/* ========================================
+   フッター
+======================================== */
+
+footer {
+    margin-top: 50px;
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+    position: relative;
+    border: solid #A7A796;
+    border-top-width: 10px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+}
+
+footer nav {
+    bottom: 20px;
+    left: 20px;
+}
+
+address {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅1100px以下
+======================================== */
+
+@media (max-width: 1100px) {
+
+    /* ロゴの配置 */
+    .logo {
+        width: auto;
+        height: 80px;
+        display: block;
+        margin-left: 170px;
+    }
+
+    /* ナビゲーションの間隔調整 */
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    /* フッターの配置 */
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer {
+        margin-top: 50px;
+        background-color: #EFEFD7;
+        width: 100%;
+        height: 145px;
+        position: relative;
+        border: solid #A7A796;
+        border-top-width: 10px;
+        border-right-width: 0px;
+        border-bottom-width: 0px;
+        border-left-width: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 58vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    /* 施工実例の表示枠 */
+    .wakuwaku {
+        width: 300px;
+        height: auto;
+        margin: 20px 50px;
+        background-color: #fff;
+        border: 10px solid #A7A796;
+        text-align: right;
+        position: relative;
+    }
+
+    /* 画像サイズ調整 */
+    main img {
+        width: 300px;
+        height: fit-content;
+        object-fit: cover;
+    }
+
+    /* 見出し表示部分のサイズ調整 */
+    .wakumozi {
+        width: 275px;
+        height: 40px;
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        background-color: #c9c9c9;
+        border-bottom: 20px solid #F1E4B5;
+    }
+
+    /* 見出しのサイズ調整 */
+    main h1 {
+        font-size: 25px;
+        width: fit-content;
+        margin: 0px auto 0px;
+    }
+
+    /* 住所の配置 */
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 58vw;
+        font-size: 20px;
+    }
+}
+
+/* ========================================
+   会社概要：新旧事務所の紹介
+======================================== */
+
+.office-area {
+    margin: 50px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: #fff;
+    border: 8px solid #A7A796;
+    outline: 12px solid #F5F4EE;
+    position: relative;
+}
+
+/* 事務所紹介のタイトル */
+.office-title {
+    width: 260px;
+    margin: -30px 0 25px -30px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 28px;
+    background-color: #c9c9c9;
+    border-bottom: 8px solid #F1E4B5;
+}
+
+/* 新旧事務所の配置 */
+.office-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 20px;
+    align-items: center;
+}
+
+/* 新旧事務所の写真 */
+.office-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* 写真の説明ラベル */
+.office-label {
+    padding: 12px 5px;
+    text-align: center;
+    font-size: 20px;
+    background-color: #c9c9c9;
+    border-bottom: 8px solid #F1E4B5;
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅810px以下
+======================================== */
+
+@media (max-width: 810px) {
+
+    /* ロゴの配置 */
+    .logo {
+        width: auto;
+        height: 70px;
+        display: block;
+        margin-left: 10px;
+    }
+
+    /* ナビゲーションの間隔調整 */
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    /* フッターのナビゲーション配置 */
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer nav {
+        bottom: 100px;
+        left: 40vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    /* 住所の配置 */
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 40vw;
+        font-size: 20px;
+    }
+
+    /* 施工実例の表示枠 */
+    .wakuwaku {
+        width: 300px;
+        height: auto;
+        margin: 20px 50px;
+        background-color: #fff;
+        border: 10px solid #A7A796;
+        text-align: right;
+        position: relative;
+    }
+
+    /* 画像サイズ調整 */
+    main img {
+        width: 300px;
+        height: fit-content;
+        object-fit: cover;
+    }
+
+    /* 見出し表示部分のサイズ調整 */
+    .wakumozi {
+        width: 250px;
+        height: 40px;
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        background-color: #c9c9c9;
+        border-bottom: 20px solid #F1E4B5;
+    }
+
+    /* 見出しのサイズ調整 */
+    main h1 {
+        font-size: 22px;
+        width: fit-content;
+        margin: 0px auto 0px;
+    }
+
+    .office-area {
+        margin: 30px 15px;
+        padding: 15px;
+    }
+
+    .office-title {
+        width: 200px;
+        margin: -15px 0 20px -15px;
+        font-size: 23px;
+    }
+
+    .office-content {
+        gap: 25px 10px;
+    }
+
+    .office-label {
+        font-size: 15px;
+    }
+}
+
+
+/* ========================================================================
+   ★ スマホ対応（画面幅600px以下）
+   ここから下が今回追加した部分です。PC・タブレット表示には影響しません。
+   上のルールを「上書き」する形で、スマホ用の縦並びレイアウトにしています。
+======================================================================== */
+
+@media (max-width: 600px) {
+
+    /* ---------- 全体 ---------- */
+
+    /* 横スクロールが出ないようにする */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- ヘッダー ---------- */
+
+    /* ロゴを中央に配置（タブレット用の左寄せ指定を打ち消す） */
+    .logo {
+        height: 50px;
+        margin: 10px auto 5px;
+    }
+
+    /* ナビゲーションを「重ね置き」から「ロゴの下に通常配置」に変更 */
+    header nav {
+        position: static;
+        padding-bottom: 10px;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0 5px;
+    }
+
+    /* ナビのリンク文字を小さく */
+    nav a {
+        font-size: 14px;
+    }
+
+    /* メイン画像を低くする */
+    header img {
+        height: 200px;
+    }
+
+    /* キャッチコピーを画像の下部に寄せて、読みやすく */
+    header h1 {
+        top: auto;
+        bottom: 12px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        font-size: 15px;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+    }
+
+    /* ---------- メインコンテンツ共通 ---------- */
+
+    /* 左右の余白を小さく */
+    main {
+        margin: 15px 10px;
+    }
+
+    /* ---------- フッター ---------- */
+
+    /* 固定の高さをやめ、中身に合わせて縦に並べる */
+    footer {
+        height: auto;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    footer .logo {
+        margin: 0 auto 8px;
+    }
+
+    footer nav {
+        position: static;
+    }
+
+    /* 住所・電話番号も重ね置きをやめて中央に表示 */
+    address {
+        position: static;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* ---------- 会社概要ページ（index5.html） ---------- */
+
+    /* 枠：枠線を細く */
+    .waku {
+        margin: 15px 0;
+        border-width: 6px;
+    }
+
+    /* 見出し「会社概要」 */
+    main h1 {
+        font-size: 18px;
+    }
+
+    /* 会社情報の文字：小さくして、長いメールアドレスは折り返す */
+    main h2 {
+        font-size: 14px;
+        margin: 8px 10px;
+        overflow-wrap: anywhere;
+    }
+
+    /* 地図の枠：横並びをやめて縦に並べる */
+    .map-area {
+        display: block;
+        padding: 0;
+    }
+
+    /* 会社基本情報の枠の余白 */
+    .company-info {
+        padding: 10px 0;
+    }
+
+    /* Googleマップ：画面幅いっぱいに */
+    .map-area iframe {
+        display: block;
+        width: 100%;
+        max-width: none;
+        height: 300px;
+    }
+
+    /* 住所欄：地図の下に通常配置 */
+    .zyuusyo {
+        padding: 5px 0;
+    }
+
+    .zyuusyo h2 {
+        font-size: 14px;
+        margin: 6px 10px;
+        overflow-wrap: anywhere;
+    }
+
+    /* 合格証書の画像：幅いっぱいに */
+    #goukaku {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* 事務所紹介の外枠 */
+    .office-area {
+        margin: 25px 14px;
+        padding: 14px;
+        border-width: 5px;
+        outline-width: 6px;
+    }
+
+    /* 「事務所」タブ */
+    .office-title {
+        width: 150px;
+        margin: -14px 0 15px -14px;
+        padding: 6px;
+        font-size: 18px;
+        border-bottom-width: 6px;
+    }
+
+    /* 新旧事務所：2列の互い違い配置をやめて縦1列に */
+    .office-content {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* 並び順：「ラベル → 写真」の順にそろえる（新事務所 → 旧事務所） */
+    .office-content > :nth-child(2) { order: 1; }  /* 新事務所ラベル */
+    .office-content > :nth-child(1) { order: 2; }  /* 新事務所写真 */
+    .office-content > :nth-child(3) { order: 3; }  /* 旧事務所ラベル */
+    .office-content > :nth-child(4) { order: 4; }  /* 旧事務所写真 */
+
+    .office-label {
+        font-size: 15px;
+    }
+}

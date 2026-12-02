@@ -1,0 +1,574 @@
+
+/* ========================================
+   全体共通設定
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ページ全体の基本設定 */
+html {
+    width: auto;
+    height: auto;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #FBFAF5;
+}
+
+
+/* ========================================
+   ヘッダー
+======================================== */
+
+header {
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+}
+
+.logo {
+    width: auto;
+    height: 80px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ナビゲーション */
+nav {
+    position: absolute;
+}
+
+header nav {
+    top: 30px;
+    right: 0;
+}
+
+nav ul {
+    margin-right: 50px;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+/* メイン画像とキャッチコピー */
+header div {
+    position: relative;
+    width: 100%;
+}
+
+header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* リンクの基本設定 */
+a {
+    color: #000000;
+    background-color: #EFEFD7;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   メインコンテンツ
+======================================== */
+
+main {
+    width: auto;
+    height: auto;
+    margin: 20px 30px;
+}
+
+/* セクション見出しの表示枠 */
+.waku {
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 10px solid #A7A796;
+    text-align: center;
+}
+
+/* 各霊園の表示枠 */
+.wakuwaku {
+    width: 500px;
+    height: auto;
+    margin: 20px 50px;
+    background-color: #fff;
+    border: 10px solid #A7A796;
+    text-align: right;
+    position: relative;
+}
+
+/* 詳細見出しの装飾 */
+.waku a {
+    font-size: 30px;
+    background-color: #a9a9a1;
+}
+
+.waku h1 {
+    border-bottom: 10px solid #F1E4B5;
+}
+
+/* 各霊園の名称表示部分 */
+.wakumozi {
+    width: 355px;
+    height: 80px;
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    background-color: #c9c9c9;
+    border-bottom: 20px solid #F1E4B5;
+}
+
+/* 見出しの基本設定 */
+main h1 {
+    width: fit-content;
+    margin: 15px auto 0px;
+}
+
+/* コンテンツの配置 */
+article {
+    width: 712px;
+    height: auto;
+    margin-right: auto;
+}
+
+section {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+/* メインコンテンツ内の画像 */
+.osyare {
+    position: relative;
+    width: 715px;
+}
+
+main img {
+    width: 500px;
+    height: fit-content;
+    object-fit: cover;
+}
+
+/* 詳細リンク画像 */
+.kuwasiku {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    border: 0px;
+}
+
+main a {
+    background-color: #00000000;
+}
+
+/* 画像横に表示する説明欄 */
+.content {
+    position: absolute;
+    top: 70px;
+    left: 314px;
+    width: 381px;
+    height: 300px;
+    z-index: -1;
+    background-color: #EFEFD7;
+    border: 10px solid #A7A796;
+}
+
+/* 説明欄の見出し */
+main h2 {
+    margin-left: 85px;
+    font-size: 30px;
+}
+
+/* 説明欄の文章 */
+main p {
+    margin-top: 10px;
+    margin-left: 75px;
+    font-size: 18px;
+    word-break: keep-all;
+}
+
+
+/* ========================================
+   フッター
+======================================== */
+
+footer {
+    margin-top: 50px;
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+    position: relative;
+    border: solid #A7A796;
+    border-top-width: 10px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+}
+
+footer nav {
+    bottom: 20px;
+    left: 20px;
+}
+
+address {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅1100px以下
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .logo {
+        width: auto;
+        height: 80px;
+        display: block;
+        margin-left: 170px;
+    }
+
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer {
+        margin-top: 50px;
+        background-color: #EFEFD7;
+        width: 100%;
+        height: 145px;
+        position: relative;
+        border: solid #A7A796;
+        border-top-width: 10px;
+        border-right-width: 0px;
+        border-bottom-width: 0px;
+        border-left-width: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 58vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    /* 霊園表示枠のサイズ調整 */
+    .wakuwaku {
+        width: 300px;
+        height: auto;
+        margin: 20px 50px;
+        background-color: #fff;
+        border: 10px solid #A7A796;
+        text-align: right;
+        position: relative;
+    }
+
+    /* 画像サイズ調整 */
+    main img {
+        width: 300px;
+        height: fit-content;
+        object-fit: cover;
+    }
+
+    /* 霊園名表示部分のサイズ調整 */
+    .wakumozi {
+        width: 275px;
+        height: 40px;
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        background-color: #c9c9c9;
+        border-bottom: 20px solid #F1E4B5;
+    }
+
+    /* 見出しのサイズ調整 */
+    main h1 {
+        font-size: 25px;
+        width: fit-content;
+        margin: 0px auto 0px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 58vw;
+        font-size: 20px;
+    }
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅810px以下
+======================================== */
+
+@media (max-width: 810px) {
+
+    .logo {
+        width: auto;
+        height: 70px;
+        display: block;
+        margin-left: 10px;
+    }
+
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer nav {
+        bottom: 100px;
+        left: 40vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 40vw;
+        font-size: 20px;
+    }
+
+    /* 霊園表示枠のサイズ調整 */
+    .wakuwaku {
+        width: 300px;
+        height: auto;
+        margin: 20px 50px;
+        background-color: #fff;
+        border: 10px solid #A7A796;
+        text-align: right;
+        position: relative;
+    }
+
+    /* 画像サイズ調整 */
+    main img {
+        width: 300px;
+        height: fit-content;
+        object-fit: cover;
+    }
+
+    /* 霊園名表示部分のサイズ調整 */
+    .wakumozi {
+        width: 250px;
+        height: 40px;
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        background-color: #c9c9c9;
+        border-bottom: 20px solid #F1E4B5;
+    }
+
+    /* 見出しのサイズ調整 */
+    main h1 {
+        font-size: 22px;
+        width: fit-content;
+        margin: 0px auto 0px;
+    }
+}
+
+
+/* ========================================================================
+   ★ スマホ対応（画面幅600px以下）
+   ここから下が今回追加した部分です。PC・タブレット表示には影響しません。
+   上のルールを「上書き」する形で、スマホ用の縦並びレイアウトにしています。
+======================================================================== */
+
+@media (max-width: 600px) {
+
+    /* ---------- 全体 ---------- */
+
+    /* 横スクロールが出ないようにする */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- ヘッダー ---------- */
+
+    /* ロゴを中央に配置（タブレット用の左寄せ指定を打ち消す） */
+    .logo {
+        height: 50px;
+        margin: 10px auto 5px;
+    }
+
+    /* ナビゲーションを「重ね置き」から「ロゴの下に通常配置」に変更 */
+    header nav {
+        position: static;
+        padding-bottom: 10px;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0 5px;
+    }
+
+    /* ナビのリンク文字を小さく */
+    nav a {
+        font-size: 14px;
+    }
+
+    /* メイン画像を低くする */
+    header img {
+        height: 200px;
+    }
+
+    /* キャッチコピーを画像の下部に寄せて、読みやすく */
+    header h1 {
+        top: auto;
+        bottom: 12px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        font-size: 15px;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+    }
+
+    /* ---------- メインコンテンツ共通 ---------- */
+
+    /* 左右の余白を小さく */
+    main {
+        margin: 15px 10px;
+    }
+
+    /* ---------- フッター ---------- */
+
+    /* 固定の高さをやめ、中身に合わせて縦に並べる */
+    footer {
+        height: auto;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    footer .logo {
+        margin: 0 auto 8px;
+    }
+
+    footer nav {
+        position: static;
+    }
+
+    /* 住所・電話番号も重ね置きをやめて中央に表示 */
+    address {
+        position: static;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* ---------- 霊園ページ・施工実例ページ（index3.html / index4.html） ---------- */
+
+    /* セクション見出しの枠（市営墓地・和型 など） */
+    .waku {
+        margin: 15px 0;
+        padding: 8px 5px;
+        border-width: 6px;
+    }
+
+    /* 見出し文字を小さく、下線を細く */
+    .waku h1 {
+        border-bottom-width: 6px;
+    }
+
+    main h1 {
+        font-size: 18px;
+        margin: 6px auto 8px;
+    }
+
+    /* 霊園・写真カードを縦1列に並べる */
+    section {
+        flex-direction: column;
+    }
+
+    /* 各カード：固定幅（300px）をやめて画面幅に合わせる */
+    .wakuwaku {
+        width: auto;
+        margin: 30px 8px 10px;
+        border-width: 6px;
+        box-sizing: border-box;
+    }
+
+    /* 霊園名タブ（左上に飛び出す部分）を小さく */
+    .wakumozi {
+        width: 210px;
+        height: 36px;
+        top: -15px;
+        left: -10px;
+        border-bottom-width: 8px;
+    }
+
+    /* タブ内の霊園名 */
+    .wakumozi h1 {
+        font-size: 15px;
+        margin: 7px auto 0;
+        border-bottom: none;
+    }
+
+    /* 画像：カード幅いっぱいに表示 */
+    main img {
+        display: block;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    /* 霊園名タブの真下にある画像だけ、タブと重ならないよう余白を追加（index3用） */
+    .wakumozi + img {
+        margin-top: 34px;
+    }
+}

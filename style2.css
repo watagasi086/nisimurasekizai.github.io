@@ -1,0 +1,536 @@
+
+/* ========================================
+   全体共通設定
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    box-sizing: border-box;
+}
+
+/* ページ全体の基本設定 */
+html {
+    width: auto;
+    height: auto;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #FBFAF5;
+}
+
+
+/* ========================================
+   ヘッダー
+======================================== */
+
+header {
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+}
+
+.logo {
+    width: auto;
+    height: 80px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ナビゲーション */
+nav {
+    position: absolute;
+}
+
+header nav {
+    top: 30px;
+    right: 0;
+}
+
+nav ul {
+    margin-right: 50px;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 0.5rem;
+}
+
+/* メイン画像とキャッチコピー */
+header div {
+    position: relative;
+    width: 100%;
+}
+
+header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+header h1 {
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* リンクの基本設定 */
+a {
+    color: #000000;
+    background-color: #EFEFD7;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   メインコンテンツ
+======================================== */
+
+main {
+    width: auto;
+    height: auto;
+    margin: 20px 30px;
+}
+
+/* 各サービスの表示枠 */
+.waku {
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #eaf4fc;
+    border: 10px solid #A7A796;
+    text-align: right;
+    position: relative;
+    padding: 10px;
+}
+
+/* サービス名を表示する見出し部分 */
+.wakumozi {
+    width: 250px;
+    height: 80px;
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    background-color: #c9c9c9;
+    border-bottom: 20px solid #F1E4B5;
+}
+
+/* お墓参り代行の説明部分 */
+#daikou {
+    margin: 60px 0 30px;
+    width: auto;
+    height: 100px;
+    text-align: center;
+}
+
+/* 詳細リンク */
+.waku a {
+    font-size: 30px;
+    background-color: #EFEFD7;
+}
+
+/* 見出しの基本設定 */
+main h1 {
+    width: fit-content;
+    font-weight: 400;
+    font-size: 25px;
+    margin: 15px auto 0px;
+}
+
+/* コンテンツの配置 */
+article {
+    width: auto;
+    height: auto;
+    flex: 0 0 auto;
+}
+
+section {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+/* 画像と説明欄の配置 */
+.osyare {
+    position: relative;
+    margin-bottom: 35px;
+    width: calc(25vw + 25vw + 20px);
+    min-width: 500px;
+}
+
+/* メインコンテンツ内の画像 */
+main img {
+    width: 25vw;
+    min-width: 200px;
+    max-width: 350px;
+    margin: 0 60px;
+    object-fit: cover;
+}
+
+/* 詳細リンク画像 */
+.kuwasiku {
+    width: 200px;
+    height: auto;
+    margin-top: 30px;
+    margin-left: 100px;
+    margin-right: 0;
+    border: 0px;
+}
+
+main a {
+    background-color: #00000000;
+}
+
+/* 画像横に表示する説明欄 */
+.content {
+    position: absolute;
+    top: 70px;
+    left: clamp(160px, 20.6vw, 310px);
+    width: clamp(200px, 25vw, 350px);
+    min-height: 250px;
+    height: auto;
+    z-index: -1;
+    background-color: #EFEFD7;
+    border: 10px solid #A7A796;
+    padding-bottom: 15px;
+}
+
+/* 説明欄の見出し */
+main h2 {
+    margin-left: 85px;
+    font-size: 30px;
+    word-break: keep-all;
+}
+
+/* 説明欄の文章 */
+main p {
+    margin-top: 10px;
+    margin-left: 85px;
+    font-size: 25px;
+    word-break: keep-all;
+    margin-right: 10px;
+    color: #0f586e;
+}
+
+
+/* ========================================
+   フッター
+======================================== */
+
+footer {
+    margin-top: 50px;
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+    position: relative;
+    border: solid #A7A796;
+    border-top-width: 10px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+    padding-bottom: 50px;
+}
+
+footer nav {
+    bottom: 20px;
+    left: 20px;
+}
+
+address {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅1100px以下
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .logo {
+        width: auto;
+        height: 80px;
+        display: block;
+        margin-left: 170px;
+    }
+
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer {
+        margin-top: 50px;
+        background-color: #EFEFD7;
+        width: 100%;
+        height: 145px;
+        position: relative;
+        border: solid #A7A796;
+        border-top-width: 10px;
+        border-right-width: 0px;
+        border-bottom-width: 0px;
+        border-left-width: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 58vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 58vw;
+        font-size: 20px;
+    }
+
+    /* 画像の上部余白 */
+    main img {
+        margin-top: 50px;
+    }
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅810px以下
+======================================== */
+
+@media (max-width: 810px) {
+
+    .logo {
+        width: auto;
+        height: 70px;
+        display: block;
+        margin-left: 10px;
+    }
+
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 40vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 40vw;
+        font-size: 20px;
+    }
+
+    /* サービス名の表示部分 */
+    .wakumozi {
+        width: 200px;
+        height: 80px;
+        position: absolute;
+        top: -20px;
+        left: -20px;
+        background-color: #c9c9c9;
+        border-bottom: 20px solid #F1E4B5;
+    }
+
+    /* 画像の配置・サイズ調整 */
+    main img {
+        margin-top: 50px;
+        width: 50vw;
+        min-width: 200px;
+        max-width: 350px;
+        object-fit: cover;
+    }
+
+    /* 見出しのサイズ調整 */
+    main h1 {
+        font-size: 20px;
+    }
+}
+
+
+/* ========================================================================
+   ★ スマホ対応（画面幅600px以下）
+   ここから下が今回追加した部分です。PC・タブレット表示には影響しません。
+   上のルールを「上書き」する形で、スマホ用の縦並びレイアウトにしています。
+======================================================================== */
+
+@media (max-width: 600px) {
+
+    /* ---------- 全体 ---------- */
+
+    /* 横スクロールが出ないようにする */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- ヘッダー ---------- */
+
+    /* ロゴを中央に配置（タブレット用の左寄せ指定を打ち消す） */
+    .logo {
+        height: 50px;
+        margin: 10px auto 5px;
+    }
+
+    /* ナビゲーションを「重ね置き」から「ロゴの下に通常配置」に変更 */
+    header nav {
+        position: static;
+        padding-bottom: 10px;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0 5px;
+    }
+
+    /* ナビのリンク文字を小さく */
+    nav a {
+        font-size: 14px;
+    }
+
+    /* メイン画像を低くする */
+    header img {
+        height: 200px;
+    }
+
+    /* キャッチコピーを画像の下部に寄せて、読みやすく */
+    header h1 {
+        top: auto;
+        bottom: 12px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        font-size: 15px;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+    }
+
+    /* ---------- メインコンテンツ共通 ---------- */
+
+    /* 左右の余白を小さく */
+    main {
+        margin: 15px 10px;
+    }
+
+    /* ---------- フッター ---------- */
+
+    /* 固定の高さをやめ、中身に合わせて縦に並べる */
+    footer {
+        height: auto;
+        margin-top: 30px;
+        padding: 15px 10px 20px;
+        text-align: center;
+    }
+
+    footer .logo {
+        margin: 0 auto 8px;
+    }
+
+    footer nav {
+        position: static;
+    }
+
+    /* 住所・電話番号も重ね置きをやめて中央に表示 */
+    address {
+        position: static;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* ---------- 各種サービスページ（index2.html） ---------- */
+
+    /* サービスごとの枠：枠線を細く、見出しタブ分の上余白を確保 */
+    .waku {
+        margin: 35px 0 20px;
+        padding: 40px 10px 10px;
+        border-width: 6px;
+        text-align: center;
+    }
+
+    /* 枠の左上に飛び出す「サービス名」タブを小さく */
+    .wakumozi {
+        width: 180px;
+        height: 50px;
+        top: -15px;
+        left: -10px;
+        border-bottom-width: 10px;
+    }
+
+    /* タブ内のサービス名 */
+    main h1 {
+        font-size: 16px;
+        margin: 8px auto 0;
+    }
+
+    /* 写真：横並びをやめて、縦に1枚ずつ幅いっぱいで表示 */
+    main img {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        margin: 10px 0 0;
+    }
+
+    /* 「お墓参り代行」の説明文 */
+    #daikou {
+        height: auto;
+        margin: 10px 0;
+    }
+
+    main h2 {
+        margin-left: 0;
+        font-size: 18px;
+        word-break: normal;
+    }
+
+    /* 「詳しくはこちら」ボタン画像 */
+    .kuwasiku {
+        display: block;
+        width: 160px;
+        margin: 10px auto 0;
+    }
+}

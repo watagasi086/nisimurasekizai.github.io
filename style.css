@@ -1,0 +1,562 @@
+/* ========================================
+   全体共通設定
+======================================== */
+
+/* 全要素の余白リセットと基本フォント */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Zen Maru Gothic", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ページ全体の基本設定 */
+html {
+    width: auto;
+    height: auto;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #FBFAF5;
+}
+
+
+/* ========================================
+   ヘッダー
+======================================== */
+
+header {
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+}
+
+/* ロゴ画像（中央寄せ） */
+.logo {
+    width: auto;
+    height: 80px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ナビゲーション（右上に重ねて配置） */
+nav {
+    position: absolute;
+}
+
+header nav {
+    top: 30px;
+    right: 0;
+}
+
+nav ul {
+    margin-right: 50px;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+/* メイン画像とキャッチコピーを重ねるための土台 */
+header div {
+    position: relative;
+    width: 100%;
+}
+
+/* メイン画像 */
+header img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* メイン画像の上に重ねるキャッチコピー */
+header h1 {
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* リンクの基本設定 */
+a {
+    color: #000000;
+    background-color: #EFEFD7;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   メインコンテンツ
+======================================== */
+
+main {
+    width: auto;
+    height: auto;
+    margin: 20px 30px;
+}
+
+/* 見出しなどを囲む枠 */
+.waku {
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 10px solid #A7A796;
+    text-align: center;
+}
+
+/* 枠内のお問い合わせボタン（リンク） */
+.waku a {
+    font-size: 30px;
+    background-color: #a9a9a1;
+}
+
+/* メインコンテンツ内の見出し（下に黄色い線） */
+main h1 {
+    width: fit-content;
+    margin: 0px auto 15px;
+    border-bottom: 10px solid #F1E4B5;
+}
+
+/* 各案内カード（Instagram・サービス・施工事例など） */
+article {
+    width: 712px;
+    height: auto;
+    margin-right: auto;
+}
+
+/* カードを折り返して並べる */
+section {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+/* カードの土台（画像・説明欄・ボタンを重ねるため relative） */
+.osyare {
+    position: relative;
+    width: 715px;
+}
+
+/* メインコンテンツ内の画像 */
+main img {
+    width: 381px;
+    margin: 0 90px 51px 0;
+    height: fit-content;
+    object-fit: cover;
+    border: 10px solid #A7A796;
+}
+
+/* 「詳しくはこちら」ボタン画像（カード上に重ねる） */
+.kuwasiku {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    top: 280px;
+    left: 420px;
+    border: 0px;
+}
+
+/* メイン内リンクの背景を透明に */
+main a {
+    background-color: #00000000;
+}
+
+/* 画像の後ろに表示する説明欄 */
+.content {
+    position: absolute;
+    top: 70px;
+    left: 314px;
+    width: 381px;
+    height: 300px;
+    z-index: -1;
+    background-color: #EFEFD7;
+    border: 10px solid #A7A796;
+}
+
+/* 説明欄の見出し */
+main h2 {
+    margin-left: 85px;
+    font-size: 29px;
+}
+
+/* 説明欄の文章 */
+main p {
+    margin-top: 10px;
+    margin-left: 75px;
+    font-size: 18px;
+    word-break: keep-all;
+}
+
+
+/* ========================================
+   フッター
+======================================== */
+
+footer {
+    margin-top: 50px;
+    background-color: #EFEFD7;
+    width: 100%;
+    height: auto;
+    position: relative;
+    border: solid #A7A796;
+    border-top-width: 10px;
+    border-right-width: 0px;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+}
+
+/* フッターのナビゲーション */
+footer nav {
+    bottom: 20px;
+    left: 20px;
+}
+
+/* 住所・電話番号（右下） */
+address {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    font-size: 20px;
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅1100px以下（タブレット）
+======================================== */
+
+@media (max-width: 1100px) {
+
+    /* ロゴの配置 */
+    .logo {
+        width: auto;
+        height: 80px;
+        display: block;
+        margin-left: 170px;
+    }
+
+    /* ナビゲーションの間隔調整 */
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    /* フッターの高さ・配置 */
+    footer {
+        margin-top: 50px;
+        background-color: #EFEFD7;
+        width: 100%;
+        height: 145px;
+        position: relative;
+        border: solid #A7A796;
+        border-top-width: 10px;
+        border-right-width: 0px;
+        border-bottom-width: 0px;
+        border-left-width: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 58vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 58vw;
+        font-size: 20px;
+    }
+}
+
+
+/* ========================================
+   レスポンシブ設定：画面幅810px以下（小さめタブレット）
+======================================== */
+
+@media (max-width: 810px) {
+
+    body {
+        width: 100%;
+    }
+
+    /* ロゴの配置・サイズ */
+    .logo {
+        width: auto;
+        height: 70px;
+        display: block;
+        margin-left: 10px;
+    }
+
+    /* ナビゲーションの間隔調整 */
+    nav ul {
+        margin-right: 0px;
+        padding: 0;
+        text-align: center;
+    }
+
+    nav li {
+        display: inline;
+        margin: 0 1px;
+    }
+
+    footer nav {
+        bottom: 20px;
+        left: 0px;
+    }
+
+    footer nav {
+        bottom: 80px;
+        left: 40vw;
+    }
+
+    footer .logo {
+        margin-top: 30px;
+    }
+
+    address {
+        position: absolute;
+        bottom: 10px;
+        left: 40vw;
+        font-size: 20px;
+    }
+
+    /* 「詳しくはこちら」ボタンの位置 */
+    .kuwasiku {
+        width: 200px;
+        height: auto;
+        position: absolute;
+        top: 500px;
+        left: 160px;
+        border: 0px;
+    }
+
+    /* カードの幅 */
+    article {
+        width: 472px;
+        height: auto;
+        margin-right: auto;
+    }
+
+    .osyare {
+        position: relative;
+        width: 472px;
+    }
+
+    /* 説明欄を画像の下に配置 */
+    .content {
+        position: absolute;
+        top: 314px;
+        left: 70px;
+        width: 381px;
+        height: 300px;
+        z-index: -1;
+        background-color: #EFEFD7;
+        border: 10px solid #A7A796;
+    }
+
+    main img {
+        width: 381px;
+        margin: 0 90px 296px 0;
+        height: fit-content;
+        object-fit: cover;
+        border: 10px solid #A7A796;
+    }
+}
+
+
+/* ========================================================================
+   ★ スマホ対応（画面幅600px以下）
+   ここから下が今回追加した部分です。PC・タブレット表示には影響しません。
+   上のルールを「上書き」する形で、スマホ用の縦並びレイアウトにしています。
+======================================================================== */
+
+@media (max-width: 600px) {
+
+    /* ---------- 全体 ---------- */
+
+    /* 横スクロールが出ないようにする */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- ヘッダー ---------- */
+
+    /* ロゴを中央に配置（タブレット用の左寄せ指定を打ち消す） */
+    .logo {
+        height: 50px;
+        margin: 10px auto 5px;
+    }
+
+    /* ナビゲーションを「重ね置き」から「ロゴの下に通常配置」に変更 */
+    header nav {
+        position: static;
+        padding-bottom: 10px;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    nav li {
+        margin: 0 5px;
+    }
+
+    /* ナビのリンク文字を小さく */
+    nav a {
+        font-size: 14px;
+    }
+
+    /* メイン画像を低くする */
+    header img {
+        height: 200px;
+    }
+
+    /* キャッチコピーを画像の下部に寄せて、読みやすく */
+    header h1 {
+        top: auto;
+        bottom: 12px;
+        padding: 0 10px;
+        box-sizing: border-box;
+        font-size: 15px;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+    }
+
+    /* ---------- メインコンテンツ ---------- */
+
+    /* 左右の余白を小さく */
+    main {
+        margin: 15px 10px;
+    }
+
+    /* 見出し枠：枠線を細く、内側に余白 */
+    .waku {
+        margin: 15px 0;
+        padding: 10px 5px;
+        border-width: 6px;
+    }
+
+    /* 見出し文字を小さく、下線を細く */
+    main h1 {
+        font-size: 17px;
+        border-bottom-width: 6px;
+        margin-bottom: 10px;
+    }
+
+    /* お問い合わせボタン */
+    .waku a {
+        font-size: 18px;
+        display: inline-block;
+        padding: 8px 12px;
+    }
+
+    /* カードを縦1列に並べる */
+    section {
+        flex-direction: column;
+    }
+
+    article {
+        width: 100%;
+        margin: 0 0 30px;
+    }
+
+    /* カード内を「画像 → 説明欄 → ボタン」の縦並びにする */
+    .osyare {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* カードの画像：横幅いっぱい */
+    main .osyare > img {
+        order: 1;
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+        border-width: 6px;
+    }
+
+    /* 説明欄：重ね置きをやめて画像の下に普通に配置 */
+    .content {
+        order: 2;
+        position: static;
+        z-index: auto;
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+        border-width: 6px;
+        padding: 12px 10px;
+    }
+
+    /* 説明欄の見出し・文章（左の大きな余白をなくす） */
+    main h2 {
+        margin-left: 0;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    main p {
+        margin: 8px 0 0;
+        font-size: 15px;
+        word-break: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* 「詳しくはこちら」ボタン：説明欄の下に通常配置 */
+    .osyare > a {
+        order: 3;
+    }
+
+    .kuwasiku {
+        position: static;
+        width: 160px;
+        margin: 12px auto 0;
+    }
+
+    /* ---------- フッター ---------- */
+
+    /* 固定の高さをやめ、中身に合わせて縦に並べる */
+    footer {
+        height: auto;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    footer .logo {
+        margin: 0 auto 8px;
+    }
+
+    footer nav {
+        position: static;
+    }
+
+    /* 住所・電話番号も重ね置きをやめて中央に表示 */
+    address {
+        position: static;
+        margin-top: 10px;
+        font-size: 14px;
+        text-align: center;
+    }
+}
