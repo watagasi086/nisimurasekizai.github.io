@@ -121,6 +121,13 @@ main {
     position: relative;
 }
 
+/*民間墓地・寺の例外設定*/
+#img-dummy {
+    height: 100px;
+    background-color: #ffffff00;
+    border: none;
+}
+
 /* 詳細見出しの装飾 */
 .waku a {
     font-size: 30px;
@@ -168,9 +175,11 @@ section {
 
 main img {
     width: 500px;
-    height: fit-content;
+    height: 400px;
     object-fit: cover;
 }
+
+
 
 /* 詳細リンク画像 */
 .kuwasiku {
